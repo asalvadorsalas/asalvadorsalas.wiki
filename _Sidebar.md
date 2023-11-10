@@ -1,3 +1,6 @@
 # My menu
-* [Home][Home]
-* [Git][Git]
+* [Home][home]
+* [Git][git]
+
+[home]: https://github.com/asalvadorsalas/asalvadorsalas/wiki/Home
+[git]: https://github.com/asalvadorsalas/asalvadorsalas/wiki/Git
