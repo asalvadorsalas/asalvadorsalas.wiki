@@ -35,3 +35,30 @@ Make sure you are in the master (GitHub) branch `git checkout master`
 Merge the main (GitLab) branch `git merge latex/main`
 
 Probably you will have conflicts, solve them manually and then push to GitLab (origin) `git push origin master`
+
+* To work in Gitlab
+```
+git checkout master
+#do things, git add and commit
+git push origin master
+```
+* To work in Latex (should be avoided)
+```
+git checkout main
+#do things, git add and commit
+git push latex main
+```
+* Synch changes from main in master:
+```
+git checkout master
+git fetch latex main:main
+git merge main
+git push origin master
+```
+* Synch changes from master in main
+```
+git checkout main
+git fetch origin master:master
+git merge master
+git push latex main
+```
